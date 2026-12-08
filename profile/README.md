@@ -37,8 +37,8 @@
 
 | Rank | Contributor | Level | Rarity | Commits | Progress | Streak | Badges | Points |
 |------|-------------|:-----:|:------:|:-------:|----------|:------:|--------|-------:|
-| 1 🥇 | [@jbampton](https://github.com/jbampton) | 🦇 Lv.410 Dark Knight | 🟧 legendary | ✏️ 206 · 🤝 204 · 📦 2 | `[░░░░░░░░]` 10% → 500 | ⚡ 2d / 🏆 5d | 🏅×15 🎯 ✋ 🌟 🌐 💪 🚀 🛡️ 🌱 📆 ⬜ 🟩 🟦 🟪 🟧 🟥 | 4,570 |
-| 2 🥈 | [@BaseMax](https://github.com/BaseMax) | 🧠 Lv.204 Braindance Tuner | 🟩 uncommon | ✏️ 186 · 🤝 18 · 📦 1 | `[░░░░░░░░]` 8% → 250 | ⚡ 2d / 🏆 3d | 🏅×12 🎯 ✋ 🌟 💪 🚀 🌱 ⬜ 🟩 🟦 🟪 🟧 🟥 | 2,435 |
+| 1 🥇 | [@jbampton](https://github.com/jbampton) | 🦇 Lv.410 Dark Knight | 🟧 legendary | ✏️ 206 · 🤝 204 · 📦 2 | `[░░░░░░░░]` 10% → 500 | ⚡ 5d | 🏅×15 🎯 ✋ 🌟 🌐 💪 🚀 🛡️ 🌱 📆 ⬜ 🟩 🟦 🟪 🟧 🟥 | 4,570 |
+| 2 🥈 | [@BaseMax](https://github.com/BaseMax) | 🧠 Lv.204 Braindance Tuner | 🟩 uncommon | ✏️ 186 · 🤝 18 · 📦 1 | `[░░░░░░░░]` 8% → 250 | ⚡ 3d | 🏅×12 🎯 ✋ 🌟 💪 🚀 🌱 ⬜ 🟩 🟦 🟪 🟧 🟥 | 2,435 |
 | 3 🥉 | [@Passion-Over-Pain](https://github.com/Passion-Over-Pain) | 🦇 Lv.14 Flying Menace | 🟩 uncommon | ✏️ 14 · 📦 1 | `[███░░░░░]` 40% → 20 | ⚡ 2d | 🏅×6 🎯 ✋ ⬜ 🟩 🟦 🟪 | 290 |
 | 4 | [@Subham-KRLX](https://github.com/Subham-KRLX) | ⌨️ Lv.7 Terminal Pro | 🟦 rare | ✏️ 7 · 📦 2 | `[█████░░░]` 70% → 10 | ⚡ 2d | 🏅×6 🎯 ✋ 🌐 ⬜ 🟩 🟦 | 215 |
 | 5 | [@iabdr](https://github.com/iabdr) | ⌨️ Lv.7 Terminal Pro | 🟦 rare | ✏️ 7 · 📦 1 | `[█████░░░]` 70% → 10 | ⚡ 1d | 🏅×5 🎯 ✋ ⬜ 🟩 🟦 | 175 |
