@@ -37,56 +37,56 @@
 
 | Rank | Contributor | Level | Rarity | Commits | Progress | Streak | Badges | Points |
 |------|-------------|:-----:|:------:|:-------:|----------|:------:|--------|-------:|
-| 1 🥇 | [@jbampton](https://github.com/jbampton) | 🦇 Lv.410 Dark Knight | 🟧 legendary | ✏️ 206 · 🤝 204 · 📦 2 | `[░░░░░░░░]` 10% → 500 | ⚡ 5d | 🏅×15 🎯 ✋ 🌟 🌐 💪 🚀 🛡️ 🌱 📆 ⬜ 🟩 🟦 🟪 🟧 🟥 | 4,570 |
+| 1 🥇 | [@jbampton](https://github.com/jbampton) | 🔱 Lv.414 Atlantian King | 🟦 rare | ✏️ 206 · 🤝 208 · 📦 2 | `[█░░░░░░░]` 14% → 500 | ⚡ 1d / 🏆 5d | 🏅×15 🎯 ✋ 🌟 🌐 💪 🚀 🛡️ 🌱 📆 ⬜ 🟩 🟦 🟪 🟧 🟥 | 4,610 |
 | 2 🥈 | [@BaseMax](https://github.com/BaseMax) | 🧠 Lv.204 Braindance Tuner | 🟩 uncommon | ✏️ 186 · 🤝 18 · 📦 1 | `[░░░░░░░░]` 8% → 250 | ⚡ 3d | 🏅×12 🎯 ✋ 🌟 💪 🚀 🌱 ⬜ 🟩 🟦 🟪 🟧 🟥 | 2,435 |
 | 3 🥉 | [@Passion-Over-Pain](https://github.com/Passion-Over-Pain) | 🦇 Lv.14 Flying Menace | 🟩 uncommon | ✏️ 14 · 📦 1 | `[███░░░░░]` 40% → 20 | ⚡ 2d | 🏅×6 🎯 ✋ ⬜ 🟩 🟦 🟪 | 290 |
 | 4 | [@Subham-KRLX](https://github.com/Subham-KRLX) | ⌨️ Lv.7 Terminal Pro | 🟦 rare | ✏️ 7 · 📦 2 | `[█████░░░]` 70% → 10 | ⚡ 2d | 🏅×6 🎯 ✋ 🌐 ⬜ 🟩 🟦 | 215 |
 | 5 | [@iabdr](https://github.com/iabdr) | ⌨️ Lv.7 Terminal Pro | 🟦 rare | ✏️ 7 · 📦 1 | `[█████░░░]` 70% → 10 | ⚡ 1d | 🏅×5 🎯 ✋ ⬜ 🟩 🟦 | 175 |
 | 6 | [@basalumutgazi](https://github.com/basalumutgazi) | 💎 Lv.5 Data Miner | 🟩 uncommon | ✏️ 5 · 📦 1 | `[████░░░░]` 50% → 10 | ⚡ 1d | 🏅×4 🎯 ✋ ⬜ 🟩 | 125 |
-| 7 | [@koushik4475](https://github.com/koushik4475) | 🌌 Lv.3 Void Walker | 🟩 uncommon | ✏️ 3 · 📦 1 | `[██░░░░░░]` 30% → 10 | ⚡ 1d | 🏅×3 🎯 ⬜ 🟩 | 90 |
-| 8 | [@tanverified](https://github.com/tanverified) | 🌌 Lv.3 Void Walker | 🟩 uncommon | ✏️ 3 · 📦 1 | `[██░░░░░░]` 30% → 10 | ⚡ 1d | 🏅×3 🎯 ⬜ 🟩 | 90 |
-| 9 | [@ayushrana182](https://github.com/ayushrana182) | 🌌 Lv.3 Void Walker | 🟩 uncommon | ✏️ 3 · 📦 1 | `[██░░░░░░]` 30% → 10 | ⚡ 1d | 🏅×3 🎯 ⬜ 🟩 | 90 |
-| 10 | [@rjphares](https://github.com/rjphares) | 🌌 Lv.3 Void Walker | 🟩 uncommon | ✏️ 3 · 📦 1 | `[██░░░░░░]` 30% → 10 | ⚡ 1d | 🏅×3 🎯 ⬜ 🟩 | 90 |
-| 11 | [@Anekenonso](https://github.com/Anekenonso) | 🌌 Lv.3 Void Walker | 🟩 uncommon | ✏️ 3 · 📦 1 | `[██░░░░░░]` 30% → 10 | ⚡ 1d | 🏅×3 🎯 ⬜ 🟩 | 90 |
-| 12 | [@sm4rtdev](https://github.com/sm4rtdev) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
-| 13 | [@MichaelHinrichs](https://github.com/MichaelHinrichs) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
-| 14 | [@TheGuyDangerous](https://github.com/TheGuyDangerous) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
-| 15 | [@eugene4545](https://github.com/eugene4545) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
-| 16 | [@anufdo](https://github.com/anufdo) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
-| 17 | [@alifiroozidev](https://github.com/alifiroozidev) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
-| 18 | [@amourri](https://github.com/amourri) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
-| 19 | [@0xMRTT](https://github.com/0xMRTT) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
-| 20 | [@SushantAdh07](https://github.com/SushantAdh07) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
-| 21 | [@rtewari056](https://github.com/rtewari056) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
-| 22 | [@yhdesai](https://github.com/yhdesai) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
-| 23 | [@ps-19](https://github.com/ps-19) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
-| 24 | [@abdorah](https://github.com/abdorah) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
-| 25 | [@VictorAraica](https://github.com/VictorAraica) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
-| 26 | [@ajakov](https://github.com/ajakov) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
-| 27 | [@vivekrajputofficial29-afk](https://github.com/vivekrajputofficial29-afk) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 28 | [@shyama-05](https://github.com/shyama-05) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 29 | [@flowerzing](https://github.com/flowerzing) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 30 | [@rohit-singh121](https://github.com/rohit-singh121) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 31 | [@quantumchain-core](https://github.com/quantumchain-core) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 32 | [@Prathamesh-Singh](https://github.com/Prathamesh-Singh) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 33 | [@titas-mahato](https://github.com/titas-mahato) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 34 | [@snowyukitty](https://github.com/snowyukitty) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 35 | [@silverhand-ai](https://github.com/silverhand-ai) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 36 | [@RowletCC](https://github.com/RowletCC) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 37 | [@e-1-s-4](https://github.com/e-1-s-4) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 38 | [@louzt](https://github.com/louzt) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 39 | [@surbhibadhe](https://github.com/surbhibadhe) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 40 | [@SaishWadnere](https://github.com/SaishWadnere) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 41 | [@GulshanJha00](https://github.com/GulshanJha00) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 42 | [@2005rishabh](https://github.com/2005rishabh) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 43 | [@SyeddTaha](https://github.com/SyeddTaha) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 44 | [@okxint](https://github.com/okxint) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 45 | [@muntasiractive](https://github.com/muntasiractive) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 46 | [@DipendraChandel](https://github.com/DipendraChandel) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 47 | [@HITMAN5050](https://github.com/HITMAN5050) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 48 | [@BDadmehr0](https://github.com/BDadmehr0) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 49 | [@Yadavpreethi](https://github.com/Yadavpreethi) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
-| 50 | [@kaifansariw](https://github.com/kaifansariw) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 7 | [@kaifansariw](https://github.com/kaifansariw) | 🌌 Lv.3 Void Walker | 🟩 uncommon | ✏️ 3 · 📦 1 | `[██░░░░░░]` 30% → 10 | ⚡ 2d | 🏅×3 🎯 ⬜ 🟩 | 95 |
+| 8 | [@koushik4475](https://github.com/koushik4475) | 🌌 Lv.3 Void Walker | 🟩 uncommon | ✏️ 3 · 📦 1 | `[██░░░░░░]` 30% → 10 | ⚡ 1d | 🏅×3 🎯 ⬜ 🟩 | 90 |
+| 9 | [@tanverified](https://github.com/tanverified) | 🌌 Lv.3 Void Walker | 🟩 uncommon | ✏️ 3 · 📦 1 | `[██░░░░░░]` 30% → 10 | ⚡ 1d | 🏅×3 🎯 ⬜ 🟩 | 90 |
+| 10 | [@ayushrana182](https://github.com/ayushrana182) | 🌌 Lv.3 Void Walker | 🟩 uncommon | ✏️ 3 · 📦 1 | `[██░░░░░░]` 30% → 10 | ⚡ 1d | 🏅×3 🎯 ⬜ 🟩 | 90 |
+| 11 | [@rjphares](https://github.com/rjphares) | 🌌 Lv.3 Void Walker | 🟩 uncommon | ✏️ 3 · 📦 1 | `[██░░░░░░]` 30% → 10 | ⚡ 1d | 🏅×3 🎯 ⬜ 🟩 | 90 |
+| 12 | [@Anekenonso](https://github.com/Anekenonso) | 🌌 Lv.3 Void Walker | 🟩 uncommon | ✏️ 3 · 📦 1 | `[██░░░░░░]` 30% → 10 | ⚡ 1d | 🏅×3 🎯 ⬜ 🟩 | 90 |
+| 13 | [@sm4rtdev](https://github.com/sm4rtdev) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
+| 14 | [@MichaelHinrichs](https://github.com/MichaelHinrichs) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
+| 15 | [@TheGuyDangerous](https://github.com/TheGuyDangerous) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
+| 16 | [@eugene4545](https://github.com/eugene4545) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
+| 17 | [@anufdo](https://github.com/anufdo) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
+| 18 | [@alifiroozidev](https://github.com/alifiroozidev) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
+| 19 | [@amourri](https://github.com/amourri) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
+| 20 | [@0xMRTT](https://github.com/0xMRTT) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
+| 21 | [@SushantAdh07](https://github.com/SushantAdh07) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
+| 22 | [@rtewari056](https://github.com/rtewari056) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
+| 23 | [@yhdesai](https://github.com/yhdesai) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
+| 24 | [@ps-19](https://github.com/ps-19) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
+| 25 | [@abdorah](https://github.com/abdorah) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
+| 26 | [@VictorAraica](https://github.com/VictorAraica) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
+| 27 | [@ajakov](https://github.com/ajakov) | 🕵️‍♂️ Lv.2 Code Breaker | ⬜ common | ✏️ 2 · 📦 1 | `[█░░░░░░░]` 20% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 55 |
+| 28 | [@vivekrajputofficial29-afk](https://github.com/vivekrajputofficial29-afk) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 29 | [@shyama-05](https://github.com/shyama-05) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 30 | [@flowerzing](https://github.com/flowerzing) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 31 | [@rohit-singh121](https://github.com/rohit-singh121) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 32 | [@quantumchain-core](https://github.com/quantumchain-core) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 33 | [@Prathamesh-Singh](https://github.com/Prathamesh-Singh) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 34 | [@titas-mahato](https://github.com/titas-mahato) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 35 | [@snowyukitty](https://github.com/snowyukitty) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 36 | [@silverhand-ai](https://github.com/silverhand-ai) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 37 | [@RowletCC](https://github.com/RowletCC) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 38 | [@e-1-s-4](https://github.com/e-1-s-4) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 39 | [@louzt](https://github.com/louzt) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 40 | [@surbhibadhe](https://github.com/surbhibadhe) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 41 | [@SaishWadnere](https://github.com/SaishWadnere) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 42 | [@GulshanJha00](https://github.com/GulshanJha00) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 43 | [@2005rishabh](https://github.com/2005rishabh) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 44 | [@SyeddTaha](https://github.com/SyeddTaha) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 45 | [@okxint](https://github.com/okxint) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 46 | [@muntasiractive](https://github.com/muntasiractive) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 47 | [@DipendraChandel](https://github.com/DipendraChandel) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 48 | [@HITMAN5050](https://github.com/HITMAN5050) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 49 | [@BDadmehr0](https://github.com/BDadmehr0) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
+| 50 | [@Yadavpreethi](https://github.com/Yadavpreethi) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
 | 51 | [@nikultaka](https://github.com/nikultaka) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
 | 52 | [@arthsaAr](https://github.com/arthsaAr) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
 | 53 | [@an1rxdh664](https://github.com/an1rxdh664) | 🛹 Lv.1 Script Kid | ⬜ common | ✏️ 1 · 📦 1 | `[░░░░░░░░]` 10% → 10 | ⚡ 1d | 🏅×2 🎯 ⬜ | 45 |
@@ -137,56 +137,56 @@
 
 | Rank | Contributor | First Commit | Last Active | Days Active | Commits/Day | Repo Breakdown | Percentile |
 |------|-------------|:------------:|:-----------:|:-----------:|:-----------:|----------------|:----------:|
-| 1 | [@jbampton](https://github.com/jbampton) | 2021-06-14 | 2026-12-06 | 77 | 5.3 | 🌐 311 · ⚙️ 99 | Top 1% |
+| 1 | [@jbampton](https://github.com/jbampton) | 2021-06-14 | 2026-12-14 | 78 | 5.3 | 🌐 315 · ⚙️ 99 | Top 1% |
 | 2 | [@BaseMax](https://github.com/BaseMax) | 2021-06-13 | 2026-12-06 | 78 | 2.6 | 🌐 204 | Top 2% |
 | 3 | [@Passion-Over-Pain](https://github.com/Passion-Over-Pain) | 2025-03-16 | 2025-03-17 | 2 | 7.0 | 🌐 14 | Top 3% |
 | 4 | [@Subham-KRLX](https://github.com/Subham-KRLX) | 2026-01-26 | 2026-11-20 | 5 | 1.4 | 🌐 5 · ⚙️ 2 | Top 4% |
 | 5 | [@iabdr](https://github.com/iabdr) | 2021-08-04 | 2021-08-04 | 1 | 7.0 | 🌐 7 | Top 5% |
 | 6 | [@basalumutgazi](https://github.com/basalumutgazi) | 2021-06-14 | 2026-01-26 | 2 | 2.5 | 🌐 5 | Top 7% |
-| 7 | [@koushik4475](https://github.com/koushik4475) | 2026-10-17 | 2026-11-06 | 3 | 1.0 | 🌐 3 | Top 8% |
-| 8 | [@tanverified](https://github.com/tanverified) | 2025-07-23 | 2025-07-23 | 1 | 3.0 | 🌐 3 | Top 9% |
-| 9 | [@ayushrana182](https://github.com/ayushrana182) | 2021-06-17 | 2021-08-24 | 2 | 1.5 | 🌐 3 | Top 10% |
-| 10 | [@rjphares](https://github.com/rjphares) | 2021-06-15 | 2021-06-15 | 1 | 3.0 | 🌐 3 | Top 11% |
-| 11 | [@Anekenonso](https://github.com/Anekenonso) | 2021-06-15 | 2021-06-15 | 1 | 3.0 | 🌐 3 | Top 12% |
-| 12 | [@sm4rtdev](https://github.com/sm4rtdev) | 2025-04-01 | 2025-04-01 | 1 | 2.0 | 🌐 2 | Top 13% |
-| 13 | [@MichaelHinrichs](https://github.com/MichaelHinrichs) | 2024-11-08 | 2024-11-08 | 1 | 2.0 | 🌐 2 | Top 14% |
-| 14 | [@TheGuyDangerous](https://github.com/TheGuyDangerous) | 2024-09-20 | 2024-09-20 | 1 | 2.0 | 🌐 2 | Top 15% |
-| 15 | [@eugene4545](https://github.com/eugene4545) | 2024-06-02 | 2024-08-19 | 2 | 1.0 | 🌐 2 | Top 16% |
-| 16 | [@anufdo](https://github.com/anufdo) | 2024-05-18 | 2024-07-13 | 2 | 1.0 | 🌐 2 | Top 17% |
-| 17 | [@alifiroozidev](https://github.com/alifiroozidev) | 2022-11-02 | 2022-11-02 | 1 | 2.0 | 🌐 2 | Top 18% |
-| 18 | [@amourri](https://github.com/amourri) | 2022-09-03 | 2022-09-03 | 1 | 2.0 | 🌐 2 | Top 20% |
-| 19 | [@0xMRTT](https://github.com/0xMRTT) | 2022-08-07 | 2022-08-07 | 1 | 2.0 | 🌐 2 | Top 21% |
-| 20 | [@SushantAdh07](https://github.com/SushantAdh07) | 2022-01-23 | 2022-01-23 | 1 | 2.0 | 🌐 2 | Top 22% |
-| 21 | [@rtewari056](https://github.com/rtewari056) | 2021-10-11 | 2021-10-11 | 1 | 2.0 | 🌐 2 | Top 23% |
-| 22 | [@yhdesai](https://github.com/yhdesai) | 2021-08-31 | 2021-08-31 | 1 | 2.0 | 🌐 2 | Top 24% |
-| 23 | [@ps-19](https://github.com/ps-19) | 2021-08-06 | 2021-08-06 | 1 | 2.0 | 🌐 2 | Top 25% |
-| 24 | [@abdorah](https://github.com/abdorah) | 2021-06-19 | 2021-06-23 | 2 | 1.0 | 🌐 2 | Top 26% |
-| 25 | [@VictorAraica](https://github.com/VictorAraica) | 2021-06-18 | 2021-06-18 | 1 | 2.0 | 🌐 2 | Top 27% |
-| 26 | [@ajakov](https://github.com/ajakov) | 2021-06-17 | 2021-06-17 | 1 | 2.0 | 🌐 2 | Top 28% |
-| 27 | [@vivekrajputofficial29-afk](https://github.com/vivekrajputofficial29-afk) | 2026-12-05 | 2026-12-05 | 1 | 1.0 | 🌐 1 | Top 29% |
-| 28 | [@shyama-05](https://github.com/shyama-05) | 2026-11-18 | 2026-11-18 | 1 | 1.0 | 🌐 1 | Top 30% |
-| 29 | [@flowerzing](https://github.com/flowerzing) | 2026-11-09 | 2026-11-09 | 1 | 1.0 | 🌐 1 | Top 32% |
-| 30 | [@rohit-singh121](https://github.com/rohit-singh121) | 2026-10-10 | 2026-10-10 | 1 | 1.0 | 🌐 1 | Top 33% |
-| 31 | [@quantumchain-core](https://github.com/quantumchain-core) | 2026-10-08 | 2026-10-08 | 1 | 1.0 | 🌐 1 | Top 34% |
-| 32 | [@Prathamesh-Singh](https://github.com/Prathamesh-Singh) | 2026-10-04 | 2026-10-04 | 1 | 1.0 | 🌐 1 | Top 35% |
-| 33 | [@titas-mahato](https://github.com/titas-mahato) | 2026-10-04 | 2026-10-04 | 1 | 1.0 | 🌐 1 | Top 36% |
-| 34 | [@snowyukitty](https://github.com/snowyukitty) | 2026-10-03 | 2026-10-03 | 1 | 1.0 | 🌐 1 | Top 37% |
-| 35 | [@silverhand-ai](https://github.com/silverhand-ai) | 2026-10-03 | 2026-10-03 | 1 | 1.0 | 🌐 1 | Top 38% |
-| 36 | [@RowletCC](https://github.com/RowletCC) | 2026-10-03 | 2026-10-03 | 1 | 1.0 | 🌐 1 | Top 39% |
-| 37 | [@e-1-s-4](https://github.com/e-1-s-4) | 2026-07-17 | 2026-07-17 | 1 | 1.0 | 🌐 1 | Top 40% |
-| 38 | [@louzt](https://github.com/louzt) | 2026-07-06 | 2026-07-06 | 1 | 1.0 | 🌐 1 | Top 41% |
-| 39 | [@surbhibadhe](https://github.com/surbhibadhe) | 2026-06-11 | 2026-06-11 | 1 | 1.0 | 🌐 1 | Top 42% |
-| 40 | [@SaishWadnere](https://github.com/SaishWadnere) | 2026-05-03 | 2026-05-03 | 1 | 1.0 | 🌐 1 | Top 43% |
-| 41 | [@GulshanJha00](https://github.com/GulshanJha00) | 2026-05-03 | 2026-05-03 | 1 | 1.0 | 🌐 1 | Top 45% |
-| 42 | [@2005rishabh](https://github.com/2005rishabh) | 2026-05-02 | 2026-05-02 | 1 | 1.0 | 🌐 1 | Top 46% |
-| 43 | [@SyeddTaha](https://github.com/SyeddTaha) | 2026-04-03 | 2026-04-03 | 1 | 1.0 | 🌐 1 | Top 47% |
-| 44 | [@okxint](https://github.com/okxint) | 2026-03-22 | 2026-03-22 | 1 | 1.0 | 🌐 1 | Top 48% |
-| 45 | [@muntasiractive](https://github.com/muntasiractive) | 2026-03-05 | 2026-03-05 | 1 | 1.0 | 🌐 1 | Top 49% |
-| 46 | [@DipendraChandel](https://github.com/DipendraChandel) | 2026-02-04 | 2026-02-04 | 1 | 1.0 | 🌐 1 | Top 50% |
-| 47 | [@HITMAN5050](https://github.com/HITMAN5050) | 2026-02-03 | 2026-02-03 | 1 | 1.0 | 🌐 1 | Top 51% |
-| 48 | [@BDadmehr0](https://github.com/BDadmehr0) | 2026-02-01 | 2026-02-01 | 1 | 1.0 | 🌐 1 | Top 52% |
-| 49 | [@Yadavpreethi](https://github.com/Yadavpreethi) | 2026-01-28 | 2026-01-28 | 1 | 1.0 | 🌐 1 | Top 53% |
-| 50 | [@kaifansariw](https://github.com/kaifansariw) | 2026-01-28 | 2026-01-28 | 1 | 1.0 | 🌐 1 | Top 54% |
+| 7 | [@kaifansariw](https://github.com/kaifansariw) | 2026-01-28 | 2026-12-14 | 3 | 1.0 | 🌐 3 | Top 8% |
+| 8 | [@koushik4475](https://github.com/koushik4475) | 2026-10-17 | 2026-11-06 | 3 | 1.0 | 🌐 3 | Top 9% |
+| 9 | [@tanverified](https://github.com/tanverified) | 2025-07-23 | 2025-07-23 | 1 | 3.0 | 🌐 3 | Top 10% |
+| 10 | [@ayushrana182](https://github.com/ayushrana182) | 2021-06-17 | 2021-08-24 | 2 | 1.5 | 🌐 3 | Top 11% |
+| 11 | [@rjphares](https://github.com/rjphares) | 2021-06-15 | 2021-06-15 | 1 | 3.0 | 🌐 3 | Top 12% |
+| 12 | [@Anekenonso](https://github.com/Anekenonso) | 2021-06-15 | 2021-06-15 | 1 | 3.0 | 🌐 3 | Top 13% |
+| 13 | [@sm4rtdev](https://github.com/sm4rtdev) | 2025-04-01 | 2025-04-01 | 1 | 2.0 | 🌐 2 | Top 14% |
+| 14 | [@MichaelHinrichs](https://github.com/MichaelHinrichs) | 2024-11-08 | 2024-11-08 | 1 | 2.0 | 🌐 2 | Top 15% |
+| 15 | [@TheGuyDangerous](https://github.com/TheGuyDangerous) | 2024-09-20 | 2024-09-20 | 1 | 2.0 | 🌐 2 | Top 16% |
+| 16 | [@eugene4545](https://github.com/eugene4545) | 2024-06-02 | 2024-08-19 | 2 | 1.0 | 🌐 2 | Top 17% |
+| 17 | [@anufdo](https://github.com/anufdo) | 2024-05-18 | 2024-07-13 | 2 | 1.0 | 🌐 2 | Top 18% |
+| 18 | [@alifiroozidev](https://github.com/alifiroozidev) | 2022-11-02 | 2022-11-02 | 1 | 2.0 | 🌐 2 | Top 20% |
+| 19 | [@amourri](https://github.com/amourri) | 2022-09-03 | 2022-09-03 | 1 | 2.0 | 🌐 2 | Top 21% |
+| 20 | [@0xMRTT](https://github.com/0xMRTT) | 2022-08-07 | 2022-08-07 | 1 | 2.0 | 🌐 2 | Top 22% |
+| 21 | [@SushantAdh07](https://github.com/SushantAdh07) | 2022-01-23 | 2022-01-23 | 1 | 2.0 | 🌐 2 | Top 23% |
+| 22 | [@rtewari056](https://github.com/rtewari056) | 2021-10-11 | 2021-10-11 | 1 | 2.0 | 🌐 2 | Top 24% |
+| 23 | [@yhdesai](https://github.com/yhdesai) | 2021-08-31 | 2021-08-31 | 1 | 2.0 | 🌐 2 | Top 25% |
+| 24 | [@ps-19](https://github.com/ps-19) | 2021-08-06 | 2021-08-06 | 1 | 2.0 | 🌐 2 | Top 26% |
+| 25 | [@abdorah](https://github.com/abdorah) | 2021-06-19 | 2021-06-23 | 2 | 1.0 | 🌐 2 | Top 27% |
+| 26 | [@VictorAraica](https://github.com/VictorAraica) | 2021-06-18 | 2021-06-18 | 1 | 2.0 | 🌐 2 | Top 28% |
+| 27 | [@ajakov](https://github.com/ajakov) | 2021-06-17 | 2021-06-17 | 1 | 2.0 | 🌐 2 | Top 29% |
+| 28 | [@vivekrajputofficial29-afk](https://github.com/vivekrajputofficial29-afk) | 2026-12-05 | 2026-12-05 | 1 | 1.0 | 🌐 1 | Top 30% |
+| 29 | [@shyama-05](https://github.com/shyama-05) | 2026-11-18 | 2026-11-18 | 1 | 1.0 | 🌐 1 | Top 32% |
+| 30 | [@flowerzing](https://github.com/flowerzing) | 2026-11-09 | 2026-11-09 | 1 | 1.0 | 🌐 1 | Top 33% |
+| 31 | [@rohit-singh121](https://github.com/rohit-singh121) | 2026-10-10 | 2026-10-10 | 1 | 1.0 | 🌐 1 | Top 34% |
+| 32 | [@quantumchain-core](https://github.com/quantumchain-core) | 2026-10-08 | 2026-10-08 | 1 | 1.0 | 🌐 1 | Top 35% |
+| 33 | [@Prathamesh-Singh](https://github.com/Prathamesh-Singh) | 2026-10-04 | 2026-10-04 | 1 | 1.0 | 🌐 1 | Top 36% |
+| 34 | [@titas-mahato](https://github.com/titas-mahato) | 2026-10-04 | 2026-10-04 | 1 | 1.0 | 🌐 1 | Top 37% |
+| 35 | [@snowyukitty](https://github.com/snowyukitty) | 2026-10-03 | 2026-10-03 | 1 | 1.0 | 🌐 1 | Top 38% |
+| 36 | [@silverhand-ai](https://github.com/silverhand-ai) | 2026-10-03 | 2026-10-03 | 1 | 1.0 | 🌐 1 | Top 39% |
+| 37 | [@RowletCC](https://github.com/RowletCC) | 2026-10-03 | 2026-10-03 | 1 | 1.0 | 🌐 1 | Top 40% |
+| 38 | [@e-1-s-4](https://github.com/e-1-s-4) | 2026-07-17 | 2026-07-17 | 1 | 1.0 | 🌐 1 | Top 41% |
+| 39 | [@louzt](https://github.com/louzt) | 2026-07-06 | 2026-07-06 | 1 | 1.0 | 🌐 1 | Top 42% |
+| 40 | [@surbhibadhe](https://github.com/surbhibadhe) | 2026-06-11 | 2026-06-11 | 1 | 1.0 | 🌐 1 | Top 43% |
+| 41 | [@SaishWadnere](https://github.com/SaishWadnere) | 2026-05-03 | 2026-05-03 | 1 | 1.0 | 🌐 1 | Top 45% |
+| 42 | [@GulshanJha00](https://github.com/GulshanJha00) | 2026-05-03 | 2026-05-03 | 1 | 1.0 | 🌐 1 | Top 46% |
+| 43 | [@2005rishabh](https://github.com/2005rishabh) | 2026-05-02 | 2026-05-02 | 1 | 1.0 | 🌐 1 | Top 47% |
+| 44 | [@SyeddTaha](https://github.com/SyeddTaha) | 2026-04-03 | 2026-04-03 | 1 | 1.0 | 🌐 1 | Top 48% |
+| 45 | [@okxint](https://github.com/okxint) | 2026-03-22 | 2026-03-22 | 1 | 1.0 | 🌐 1 | Top 49% |
+| 46 | [@muntasiractive](https://github.com/muntasiractive) | 2026-03-05 | 2026-03-05 | 1 | 1.0 | 🌐 1 | Top 50% |
+| 47 | [@DipendraChandel](https://github.com/DipendraChandel) | 2026-02-04 | 2026-02-04 | 1 | 1.0 | 🌐 1 | Top 51% |
+| 48 | [@HITMAN5050](https://github.com/HITMAN5050) | 2026-02-03 | 2026-02-03 | 1 | 1.0 | 🌐 1 | Top 52% |
+| 49 | [@BDadmehr0](https://github.com/BDadmehr0) | 2026-02-01 | 2026-02-01 | 1 | 1.0 | 🌐 1 | Top 53% |
+| 50 | [@Yadavpreethi](https://github.com/Yadavpreethi) | 2026-01-28 | 2026-01-28 | 1 | 1.0 | 🌐 1 | Top 54% |
 | 51 | [@nikultaka](https://github.com/nikultaka) | 2026-01-28 | 2026-01-28 | 1 | 1.0 | 🌐 1 | Top 55% |
 | 52 | [@arthsaAr](https://github.com/arthsaAr) | 2026-01-28 | 2026-01-28 | 1 | 1.0 | 🌐 1 | Top 57% |
 | 53 | [@an1rxdh664](https://github.com/an1rxdh664) | 2026-01-28 | 2026-01-28 | 1 | 1.0 | 🌐 1 | Top 58% |
