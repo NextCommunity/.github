@@ -37,13 +37,13 @@
 
 | Rank | Contributor | Level | Rarity | Commits | Progress | Streak | Badges | Points |
 |------|-------------|:-----:|:------:|:-------:|----------|:------:|--------|-------:|
-| 1 🥇 | [@jbampton](https://github.com/jbampton) | 🔱 Lv.414 Atlantian King | 🟦 rare | ✏️ 206 · 🤝 208 · 📦 2 | `[█░░░░░░░]` 14% → 500 | ⚡ 5d | 🏅×15 🎯 ✋ 🌟 🌐 💪 🚀 🛡️ 🌱 📆 ⬜ 🟩 🟦 🟪 🟧 🟥 | 4,610 |
-| 2 🥈 | [@BaseMax](https://github.com/BaseMax) | 🧠 Lv.204 Braindance Tuner | 🟩 uncommon | ✏️ 186 · 🤝 18 · 📦 1 | `[░░░░░░░░]` 8% → 250 | ⚡ 3d | 🏅×12 🎯 ✋ 🌟 💪 🚀 🌱 ⬜ 🟩 🟦 🟪 🟧 🟥 | 2,435 |
+| 1 🥇 | [@jbampton](https://github.com/jbampton) | 👽 Lv.415 Martian Manhunter | 🟪 epic | ✏️ 206 · 🤝 209 · 📦 2 | `[█░░░░░░░]` 15% → 500 | ⚡ 1d / 🏆 5d | 🏅×15 🎯 ✋ 🌟 🌐 💪 🚀 🛡️ 🌱 📆 ⬜ 🟩 🟦 🟪 🟧 🟥 | 4,620 |
+| 2 🥈 | [@BaseMax](https://github.com/BaseMax) | 💉 Lv.205 Ripperdoc Apprentice | 🟩 uncommon | ✏️ 186 · 🤝 19 · 📦 1 | `[░░░░░░░░]` 10% → 250 | ⚡ 1d / 🏆 3d | 🏅×12 🎯 ✋ 🌟 💪 🚀 🌱 ⬜ 🟩 🟦 🟪 🟧 🟥 | 2,445 |
 | 3 🥉 | [@Passion-Over-Pain](https://github.com/Passion-Over-Pain) | 🦇 Lv.14 Flying Menace | 🟩 uncommon | ✏️ 14 · 📦 1 | `[███░░░░░]` 40% → 20 | ⚡ 2d | 🏅×6 🎯 ✋ ⬜ 🟩 🟦 🟪 | 290 |
 | 4 | [@Subham-KRLX](https://github.com/Subham-KRLX) | ⌨️ Lv.7 Terminal Pro | 🟦 rare | ✏️ 7 · 📦 2 | `[█████░░░]` 70% → 10 | ⚡ 2d | 🏅×6 🎯 ✋ 🌐 ⬜ 🟩 🟦 | 215 |
 | 5 | [@iabdr](https://github.com/iabdr) | ⌨️ Lv.7 Terminal Pro | 🟦 rare | ✏️ 7 · 📦 1 | `[█████░░░]` 70% → 10 | ⚡ 1d | 🏅×5 🎯 ✋ ⬜ 🟩 🟦 | 175 |
 | 6 | [@basalumutgazi](https://github.com/basalumutgazi) | 💎 Lv.5 Data Miner | 🟩 uncommon | ✏️ 5 · 📦 1 | `[████░░░░]` 50% → 10 | ⚡ 1d | 🏅×4 🎯 ✋ ⬜ 🟩 | 125 |
-| 7 | [@kaifansariw](https://github.com/kaifansariw) | 🌌 Lv.3 Void Walker | 🟩 uncommon | ✏️ 3 · 📦 1 | `[██░░░░░░]` 30% → 10 | ⚡ 2d | 🏅×3 🎯 ⬜ 🟩 | 95 |
+| 7 | [@kaifansariw](https://github.com/kaifansariw) | 🐛 Lv.4 Bug Hunter | 🟩 uncommon | ✏️ 4 · 📦 1 | `[███░░░░░]` 40% → 10 | ⚡ 1d / 🏆 2d | 🏅×3 🎯 ⬜ 🟩 | 105 |
 | 8 | [@koushik4475](https://github.com/koushik4475) | 🌌 Lv.3 Void Walker | 🟩 uncommon | ✏️ 3 · 📦 1 | `[██░░░░░░]` 30% → 10 | ⚡ 1d | 🏅×3 🎯 ⬜ 🟩 | 90 |
 | 9 | [@tanverified](https://github.com/tanverified) | 🌌 Lv.3 Void Walker | 🟩 uncommon | ✏️ 3 · 📦 1 | `[██░░░░░░]` 30% → 10 | ⚡ 1d | 🏅×3 🎯 ⬜ 🟩 | 90 |
 | 10 | [@ayushrana182](https://github.com/ayushrana182) | 🌌 Lv.3 Void Walker | 🟩 uncommon | ✏️ 3 · 📦 1 | `[██░░░░░░]` 30% → 10 | ⚡ 1d | 🏅×3 🎯 ⬜ 🟩 | 90 |
@@ -137,13 +137,13 @@
 
 | Rank | Contributor | First Commit | Last Active | Days Active | Commits/Day | Repo Breakdown | Percentile |
 |------|-------------|:------------:|:-----------:|:-----------:|:-----------:|----------------|:----------:|
-| 1 | [@jbampton](https://github.com/jbampton) | 2021-06-14 | 2026-12-14 | 78 | 5.3 | 🌐 315 · ⚙️ 99 | Top 1% |
-| 2 | [@BaseMax](https://github.com/BaseMax) | 2021-06-13 | 2026-12-06 | 78 | 2.6 | 🌐 204 | Top 2% |
+| 1 | [@jbampton](https://github.com/jbampton) | 2021-06-14 | 2026-12-17 | 79 | 5.3 | 🌐 316 · ⚙️ 99 | Top 1% |
+| 2 | [@BaseMax](https://github.com/BaseMax) | 2021-06-13 | 2026-12-17 | 79 | 2.6 | 🌐 205 | Top 2% |
 | 3 | [@Passion-Over-Pain](https://github.com/Passion-Over-Pain) | 2025-03-16 | 2025-03-17 | 2 | 7.0 | 🌐 14 | Top 3% |
 | 4 | [@Subham-KRLX](https://github.com/Subham-KRLX) | 2026-01-26 | 2026-11-20 | 5 | 1.4 | 🌐 5 · ⚙️ 2 | Top 4% |
 | 5 | [@iabdr](https://github.com/iabdr) | 2021-08-04 | 2021-08-04 | 1 | 7.0 | 🌐 7 | Top 5% |
 | 6 | [@basalumutgazi](https://github.com/basalumutgazi) | 2021-06-14 | 2026-01-26 | 2 | 2.5 | 🌐 5 | Top 7% |
-| 7 | [@kaifansariw](https://github.com/kaifansariw) | 2026-01-28 | 2026-12-14 | 3 | 1.0 | 🌐 3 | Top 8% |
+| 7 | [@kaifansariw](https://github.com/kaifansariw) | 2026-01-28 | 2026-12-17 | 4 | 1.0 | 🌐 4 | Top 8% |
 | 8 | [@koushik4475](https://github.com/koushik4475) | 2026-10-17 | 2026-11-06 | 3 | 1.0 | 🌐 3 | Top 9% |
 | 9 | [@tanverified](https://github.com/tanverified) | 2025-07-23 | 2025-07-23 | 1 | 3.0 | 🌐 3 | Top 10% |
 | 10 | [@ayushrana182](https://github.com/ayushrana182) | 2021-06-17 | 2021-08-24 | 2 | 1.5 | 🌐 3 | Top 11% |
