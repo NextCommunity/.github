@@ -37,13 +37,13 @@
 
 | Rank | Contributor | Level | Rarity | Commits | Progress | Streak | Badges | Points |
 |------|-------------|:-----:|:------:|:-------:|----------|:------:|--------|-------:|
-| 1 🥇 | [@jbampton](https://github.com/jbampton) | 👽 Lv.415 Martian Manhunter | 🟪 epic | ✏️ 206 · 🤝 209 · 📦 2 | `[█░░░░░░░]` 15% → 500 | ⚡ 1d / 🏆 5d | 🏅×15 🎯 ✋ 🌟 🌐 💪 🚀 🛡️ 🌱 📆 ⬜ 🟩 🟦 🟪 🟧 🟥 | 4,620 |
-| 2 🥈 | [@BaseMax](https://github.com/BaseMax) | 💉 Lv.205 Ripperdoc Apprentice | 🟩 uncommon | ✏️ 186 · 🤝 19 · 📦 1 | `[░░░░░░░░]` 10% → 250 | ⚡ 1d / 🏆 3d | 🏅×12 🎯 ✋ 🌟 💪 🚀 🌱 ⬜ 🟩 🟦 🟪 🟧 🟥 | 2,445 |
+| 1 🥇 | [@jbampton](https://github.com/jbampton) | 👽 Lv.415 Martian Manhunter | 🟪 epic | ✏️ 206 · 🤝 209 · 📦 2 | `[█░░░░░░░]` 15% → 500 | ⚡ 5d | 🏅×15 🎯 ✋ 🌟 🌐 💪 🚀 🛡️ 🌱 📆 ⬜ 🟩 🟦 🟪 🟧 🟥 | 4,620 |
+| 2 🥈 | [@BaseMax](https://github.com/BaseMax) | 💉 Lv.205 Ripperdoc Apprentice | 🟩 uncommon | ✏️ 186 · 🤝 19 · 📦 1 | `[░░░░░░░░]` 10% → 250 | ⚡ 3d | 🏅×12 🎯 ✋ 🌟 💪 🚀 🌱 ⬜ 🟩 🟦 🟪 🟧 🟥 | 2,445 |
 | 3 🥉 | [@Passion-Over-Pain](https://github.com/Passion-Over-Pain) | 🦇 Lv.14 Flying Menace | 🟩 uncommon | ✏️ 14 · 📦 1 | `[███░░░░░]` 40% → 20 | ⚡ 2d | 🏅×6 🎯 ✋ ⬜ 🟩 🟦 🟪 | 290 |
 | 4 | [@Subham-KRLX](https://github.com/Subham-KRLX) | ⌨️ Lv.7 Terminal Pro | 🟦 rare | ✏️ 7 · 📦 2 | `[█████░░░]` 70% → 10 | ⚡ 2d | 🏅×6 🎯 ✋ 🌐 ⬜ 🟩 🟦 | 215 |
 | 5 | [@iabdr](https://github.com/iabdr) | ⌨️ Lv.7 Terminal Pro | 🟦 rare | ✏️ 7 · 📦 1 | `[█████░░░]` 70% → 10 | ⚡ 1d | 🏅×5 🎯 ✋ ⬜ 🟩 🟦 | 175 |
 | 6 | [@basalumutgazi](https://github.com/basalumutgazi) | 💎 Lv.5 Data Miner | 🟩 uncommon | ✏️ 5 · 📦 1 | `[████░░░░]` 50% → 10 | ⚡ 1d | 🏅×4 🎯 ✋ ⬜ 🟩 | 125 |
-| 7 | [@kaifansariw](https://github.com/kaifansariw) | 🐛 Lv.4 Bug Hunter | 🟩 uncommon | ✏️ 4 · 📦 1 | `[███░░░░░]` 40% → 10 | ⚡ 1d / 🏆 2d | 🏅×3 🎯 ⬜ 🟩 | 105 |
+| 7 | [@kaifansariw](https://github.com/kaifansariw) | 🐛 Lv.4 Bug Hunter | 🟩 uncommon | ✏️ 4 · 📦 1 | `[███░░░░░]` 40% → 10 | ⚡ 2d | 🏅×3 🎯 ⬜ 🟩 | 105 |
 | 8 | [@koushik4475](https://github.com/koushik4475) | 🌌 Lv.3 Void Walker | 🟩 uncommon | ✏️ 3 · 📦 1 | `[██░░░░░░]` 30% → 10 | ⚡ 1d | 🏅×3 🎯 ⬜ 🟩 | 90 |
 | 9 | [@tanverified](https://github.com/tanverified) | 🌌 Lv.3 Void Walker | 🟩 uncommon | ✏️ 3 · 📦 1 | `[██░░░░░░]` 30% → 10 | ⚡ 1d | 🏅×3 🎯 ⬜ 🟩 | 90 |
 | 10 | [@ayushrana182](https://github.com/ayushrana182) | 🌌 Lv.3 Void Walker | 🟩 uncommon | ✏️ 3 · 📦 1 | `[██░░░░░░]` 30% → 10 | ⚡ 1d | 🏅×3 🎯 ⬜ 🟩 | 90 |
