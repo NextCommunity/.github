@@ -38,7 +38,7 @@
 | Rank | Contributor | Level | Rarity | Commits | Progress | Streak | Badges | Points |
 |------|-------------|:-----:|:------:|:-------:|----------|:------:|--------|-------:|
 | 1 🥇 | [@jbampton](https://github.com/jbampton) | 👽 Lv.415 Martian Manhunter | 🟪 epic | ✏️ 206 · 🤝 209 · 📦 2 | `[█░░░░░░░]` 15% → 500 | ⚡ 5d | 🏅×15 🎯 ✋ 🌟 🌐 💪 🚀 🛡️ 🌱 📆 ⬜ 🟩 🟦 🟪 🟧 🟥 | 4,620 |
-| 2 🥈 | [@BaseMax](https://github.com/BaseMax) | 💉 Lv.205 Ripperdoc Apprentice | 🟩 uncommon | ✏️ 186 · 🤝 19 · 📦 1 | `[░░░░░░░░]` 10% → 250 | ⚡ 3d | 🏅×12 🎯 ✋ 🌟 💪 🚀 🌱 ⬜ 🟩 🟦 🟪 🟧 🟥 | 2,445 |
+| 2 🥈 | [@BaseMax](https://github.com/BaseMax) | 🕸️ Lv.206 Neural Linker | 🟦 rare | ✏️ 186 · 🤝 20 · 📦 1 | `[░░░░░░░░]` 12% → 250 | ⚡ 1d / 🏆 3d | 🏅×12 🎯 ✋ 🌟 💪 🚀 🌱 ⬜ 🟩 🟦 🟪 🟧 🟥 | 2,455 |
 | 3 🥉 | [@Passion-Over-Pain](https://github.com/Passion-Over-Pain) | 🦇 Lv.14 Flying Menace | 🟩 uncommon | ✏️ 14 · 📦 1 | `[███░░░░░]` 40% → 20 | ⚡ 2d | 🏅×6 🎯 ✋ ⬜ 🟩 🟦 🟪 | 290 |
 | 4 | [@Subham-KRLX](https://github.com/Subham-KRLX) | ⌨️ Lv.7 Terminal Pro | 🟦 rare | ✏️ 7 · 📦 2 | `[█████░░░]` 70% → 10 | ⚡ 2d | 🏅×6 🎯 ✋ 🌐 ⬜ 🟩 🟦 | 215 |
 | 5 | [@iabdr](https://github.com/iabdr) | ⌨️ Lv.7 Terminal Pro | 🟦 rare | ✏️ 7 · 📦 1 | `[█████░░░]` 70% → 10 | ⚡ 1d | 🏅×5 🎯 ✋ ⬜ 🟩 🟦 | 175 |
@@ -138,7 +138,7 @@
 | Rank | Contributor | First Commit | Last Active | Days Active | Commits/Day | Repo Breakdown | Percentile |
 |------|-------------|:------------:|:-----------:|:-----------:|:-----------:|----------------|:----------:|
 | 1 | [@jbampton](https://github.com/jbampton) | 2021-06-14 | 2026-12-17 | 79 | 5.3 | 🌐 316 · ⚙️ 99 | Top 1% |
-| 2 | [@BaseMax](https://github.com/BaseMax) | 2021-06-13 | 2026-12-17 | 79 | 2.6 | 🌐 205 | Top 2% |
+| 2 | [@BaseMax](https://github.com/BaseMax) | 2021-06-13 | 2026-12-20 | 80 | 2.6 | 🌐 206 | Top 2% |
 | 3 | [@Passion-Over-Pain](https://github.com/Passion-Over-Pain) | 2025-03-16 | 2025-03-17 | 2 | 7.0 | 🌐 14 | Top 3% |
 | 4 | [@Subham-KRLX](https://github.com/Subham-KRLX) | 2026-01-26 | 2026-11-20 | 5 | 1.4 | 🌐 5 · ⚙️ 2 | Top 4% |
 | 5 | [@iabdr](https://github.com/iabdr) | 2021-08-04 | 2021-08-04 | 1 | 7.0 | 🌐 7 | Top 5% |
